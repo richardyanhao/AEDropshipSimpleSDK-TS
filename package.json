@@ -1,0 +1,64 @@
+{
+  "name": "aedropship-simple-sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for AliExpress dropshipping API - Complete port of Java version",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "format": "prettier --write src/**/*.ts",
+    "clean": "rimraf dist",
+    "prepublishOnly": "npm run clean && npm run build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "aliexpress",
+    "dropship",
+    "api",
+    "sdk",
+    "typescript",
+    "nodejs",
+    "ecommerce"
+  ],
+  "author": "Richard Yanhao <yanhaorichard@gmail.com>",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/richardyanhao/AEDropshipSimpleSDK-TypeScript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/richardyanhao/AEDropshipSimpleSDK-TypeScript/issues"
+  },
+  "homepage": "https://github.com/richardyanhao/AEDropshipSimpleSDK-TypeScript#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.3.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.0",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "jest": "^29.5.0",
+    "prettier": "^3.0.0",
+    "rimraf": "^5.0.0",
+    "ts-jest": "^29.1.0",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ]
+}
